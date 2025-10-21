@@ -6,7 +6,7 @@
 #    By: xlebecq <xlebecq@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/10/10 16:17:21 by xlebecq           #+#    #+#              #
-#    Updated: 2025/10/10 23:17:30 by xlebecq          ###   ########.fr        #
+#    Updated: 2025/10/21 11:05:12 by xlebecq          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -43,7 +43,6 @@ $(OBJS_DIR)%.o: %.cpp
 	@echo "$(BLUE)[CXX]$(RESET) compiling $<"
 
 clean:
-	$(MAKE) clean -C $(LIBFT_DIR)
 	$(RM) -r $(OBJS_DIR)
 	@echo "$(GREEN)Cleaned object files.$(RESET)"
 
